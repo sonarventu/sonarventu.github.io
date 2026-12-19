@@ -32,7 +32,6 @@ Earlier, I completed my undergraduate studies in Sapienza University (Rome, Ital
 <li>Non-Markovian stochastic processes and fluctuation-induced forces,</li>
 <li>Nonequilibrium statistical field theory,</li>
 <li>Classical interacting particle systems,</li>
-<li>Stochastic dynamics in soft and active matter,</li>
 <li>Random matrix theory and disordered systems.</li>
 </ul>
 <p>&nbsp;</p>
